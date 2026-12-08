@@ -40,7 +40,7 @@ public class MathMethods_Activity {
 
         // Scenario: A game uses a random decimal to decide a random event or prize.
         double randomValue = Math.random();
-        System.out.println("Math.random(): " + randomValue);
+        System.out.println("Math.random(): " +  (int)(randomValue * 120));
 
         // Scenario: Banking and science applications use e^x for growth and decay formulas.
         double exponentValue = 4;
